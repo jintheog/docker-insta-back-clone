@@ -16,6 +16,6 @@ FROM eclipse-temurin:21-jdk-alpine
 
 WORKDIR /app
 
-copy --from=builder /app/build/libs/*.jar app.jar
+COPY --from=builder /app/build/libs/*.jar app.jar
 
 CMD ["java", "-jar", "app.jar"]
